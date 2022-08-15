@@ -1,10 +1,28 @@
 # PokéClassic  
 > _**PokéClassic** is a hack of Pokémon Emerald, using Pret's [decompilation](https://github.com/pret/pokeemerald). PokéClassic seeks to recreate a Gen 1 experience based on Pokémon Yellow, but will utilize Emerald's extra features while adding some new content, quality of life features, and modern battle mechanics._
 
-## Gameplay Wiki
-_Information related to playing PokéClassic_
+## PokéClassic Guides
+_Information related to playing PokéClassic_  
+* Changes from Gen 3
+* Pokémon Locations
+* Partner Pokémon
+* Daily Events
+* New Content
 
-## Branch Wiki
+## Branches
 _Information related to building PokéClassic_
+
+
+Customized Branches:
+* **FRLG Tiles** 
+* **Merp's Lighting**
+* **Costumes**  
+* **Surfing Pokemon**
+* **Dexnav** 
+
+Other Feature Branches:
+* **Battle Engine**
+* **Debug**
+
 
 
