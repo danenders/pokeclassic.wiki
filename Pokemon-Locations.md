@@ -1,0 +1,152 @@
+### Routes
+Route 1
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Pidgey | - | 70% | 30% | 2 - 7 |
+| Rattata | - | 30% | 70% | 2 - 7 |
+
+Route 2
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Rattata | - | 20% | 50% | 3 - 4 |
+| Pidgey | - | 50% | 10% | 3 - 7 |
+| Nidoran ♀| - | 15% | 20% | 4 - 6 |
+| Nidoran ♂ | - | 15% | 20% | 4 - 6 |
+
+Route 3
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Spearow| - | 55% | 30% | 8 - 12 |
+| Rattata | - | 15% | 50% | 10 - 12 |
+| Sandshrew| - | 15% | 20% | 8 - 10 |
+| Mankey | - | 15% | 0% | 9 - 9 |
+
+Route 4
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Spearow| - | 55% | 20% | 8 - 12 |
+| Rattata | - | 10% | 35% | 10 - 12 |
+| Sandshrew| - | 15% | 20% | 8 - 10 |
+| Mankey | - | 15% | 0% | 9 - 9 |
+| Ekans | - | 5% | 25% | 6 - 12 |
+
+Route 5
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Pidgey | - | 40% | 0% | 15 - 17 |
+| Rattata | - | 20% | 30% | 14 - 16 |
+| Abra | - | 15% | 20% | 7 - 7 |
+| Jigglypuff | - | 10% | 25% | 3 - 7 |
+| Pidgeotto | - | 5% | 0% | 17 - 17 |
+| Meowth | - | 10% | 25% | 10 - 16 |
+
+Route 6
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 7
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 8
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 9
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 10
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 11
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 12
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 13
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 14
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 15
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 16
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 17
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 18
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 19
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 20
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 21
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 22
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 23
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 24
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+Route 25
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| ? | - | ?% | ?% | ? - ? |
+
+### Towns and Cities
+
+Pallet Town
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Magikarp | Old Rod | 100% | 0% | 5 - 10 |
+| Tentacool | Old Rod | 0% | 100% | 5 - 10 |
+| ? | Good Rod | 60% | 0% | 5 - 15 |
+| ? | Good Rod | 20% | 0% | 5 - 15 |
+| ? | Good Rod | 20% | 0% | 5 - 15 |
