@@ -14,7 +14,7 @@ _Information related to building PokéClassic_
 
 
 Customized Branches:
-* **FRLG Tiles** 
+* **[FRLG Tiles](https://github.com/danenders/pokeclassic/wiki/FRLG-Tiles)**: Rebuild Kanto in Emerald!
 * **Merp's Lighting**
 * **Costumes**  
 * **Surfing Pokemon**
