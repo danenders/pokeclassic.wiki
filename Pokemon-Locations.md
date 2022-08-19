@@ -140,9 +140,6 @@ Route 11
 | Tentacool | Super Rod | 0%   | 5%   | 15 - 15 |
 | Horsea    | Super Rod | 5%   | 0%   | 15 - 15 |
 
-
-
-
 Route 12
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
@@ -166,8 +163,6 @@ Route 12
 | Tentacool  | Super Rod | 0%   | 60%  | 20 - 25 |
 | Tentacruel | Super Rod | 0%   | 40%  | 25 - 35 |
 
-
-
 Route 13
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
@@ -176,22 +171,55 @@ Route 13
 Route 14
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Bellsprout | - | 50% | 0%  | 26 - 28 |
+| Weepinbell | - | 30% | 0%  | 30 |
+| Oddish     | - | 0%  | 50% | 26 - 28 |
+| Gloom      | - | 0%  | 30% | 30 |
+| Pidgeotto  | - | 19% | 0%  | 30 |
+| Venonat    | - | 1%  | 19% | 24 - 27 |
+| Venomoth   | - | ?%  | 1%  | 30 |
 
 Route 15
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Bellsprout | - | 50% | 0%  | 26 - 28 |
+| Weepinbell | - | 30% | 0%  | 30 |
+| Oddish     | - | 0%  | 50% | 26 - 28 |
+| Gloom      | - | 0%  | 30% | 30 |
+| Pidgeotto  | - | 19% | 0%  | 30 |
+| Venonat    | - | 1%  | 19% | 24 - 27 |
+| Venomoth   | - | ?%  | 1%  | 30 |
 
 Route 16
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Doduo    | - | 35% | 35% | 22 - 26 |
+| Rattata  | - | 25% | 25% | 23 - 24 |
+| Raticate | - | 5% | 5% | 25 - 26 |
+| Spearow  | - | 30 | 0% | 22 - 23 |
+| Fearow   | - | 5% | 0% | 24 |
+| Grimer   | - | 0% | 30% | 26 - 28 |
+| Muk      | - | 0% | 5% | 30 |
 
 Route 17
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Doduo   | - | 55% | 55% | 26 - 28 |
+| Dodrio  | - | 5%  | 5%  | 29 |
+| Ponyta  | - | 24% | 0%  | 28 - 32 |
+| Fearow  | - | 20% | 0%  | 27 - 29 |
+| Grimer  | - | 0%  | 24% | 28 - 32 |
+| Muk     | - | 0%  | 5%  | 29 |
+| Chansey | - | 1%  | 1%  | 28 - 32 |
+| Slowpoke   | Surfing   | 95%  | 0%   | 15 - 15 |
+| Slowbro    | Surfing   | 5%   | 0%   | 15 - 20 |
+| Psyduck    | Surfing   | 0%   | 95%  | 15 - 15 |
+| Golduck    | Surfing   | 0%   | 5%   | 15 - 20 |
+| Magikarp  | Old Rod   | 100% | 100% | 5 - 5   |
+| Poliwag   | Good Rod  | 20%  | 80%  | 10 - 10 |
+| Goldeen   | Good Rod  | 80%  | 20%  | 10 - 10 |
+| Krabby    | Super Rod | 40%  | 60%  | 15 - 15 |
+| Shellder  | Super Rod | 60%  | 40%  | 15 - 15 |
 
 Route 18
 | Pokemon | Method | Day | Night | Level |
