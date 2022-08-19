@@ -54,8 +54,8 @@ Route 6
 | Psyduck    | Surfing   | 0%   | 95%  | 15 - 15 |
 | Golduck    | Surfing   | 0%   | 5%   | 15 - 20 |
 | Magikarp   | Old Rod   | 100% | 100% | 5 - 5 |
-| Poliwag    | Good Rod  | 80%  | 20%  | 10 - 10 |
-| Goldeen    | Good Rod  | 20%  | 80%  | 10 - 10 |
+| Poliwag    | Good Rod  | 20%  | 80%  | 10 - 10 |
+| Goldeen    | Good Rod  | 80%  | 20%  | 10 - 10 |
 | Shellder   | Super Rod | 40%  | 60%  | 15 - 15 |
 | Krabby     | Super Rod | 60%  | 40%  | 15 - 15 |
 
@@ -117,8 +117,8 @@ Route 11
 | Psyduck    | Surfing   | 0%   | 95%  | 15 - 15 |
 | Golduck    | Surfing   | 0%   | 5%   | 15 - 20 |
 | Magikarp  | Old Rod   | 100% | 100% | 5 - 5   |
-| Poliwag   | Good Rod  | 80%  | 20%  | 10 - 10 |
-| Goldeen   | Good Rod  | 20%  | 80%  | 10 - 10 |
+| Poliwag   | Good Rod  | 20%  | 80%  | 10 - 10 |
+| Goldeen   | Good Rod  | 80%  | 20%  | 10 - 10 |
 | Krabby    | Super Rod | 40%  | 55%  | 15 - 15 |
 | Shellder  | Super Rod | 55%  | 40%  | 15 - 15 |
 | Tentacool | Super Rod | 0%   | 5%   | 15 - 15 |
@@ -130,7 +130,27 @@ Route 11
 Route 12
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Bellsprout | - | 30% | 9%  | 25 - 27 |
+| Weepinbell | - | 5%  | 1%  | 29 - 29 |
+| Farfetch'd | - | 10% | 0%  | 26 - 31 |
+| Pidgey     | - | 25% | 15% | 28 - 28 |
+| Pidgeotto  | - | 20% | 10% | 28 - 28 |
+| Oddish     | - | 9%  | 30%  | 25 - 27 |
+| Gloom      | - | 1%  | 5% | 29 - 29 |
+| Venonat    | - | 0%  | 30% | 24 - 26 |
+| Slowpoke   | Surfing   | 95%  | 0%   | 15 - 15 |
+| Slowbro    | Surfing   | 5%   | 0%   | 15 - 20 |
+| Tentacool  | Surfing   | 0%   | 95%  | 15 - 15 |
+| Tentacruel | Surfing   | 0%   | 5%   | 15 - 20 |
+| Magikarp   | Old Rod   | 100% | 100% | 5 - 5   |
+| Poliwag    | Good Rod  | 20%  | 80%  | 10 - 10 |
+| Goldeen    | Good Rod  | 80%  | 20%  | 10 - 10 |
+| Horsea     | Super Rod | 60%  | 0%   | 20 - 25 |
+| Seadra     | Super Rod | 40%  | 0%   | 25 - 35 |
+| Tentacool  | Super Rod | 0%   | 60%  | 20 - 25 |
+| Tentacruel | Super Rod | 0%   | 40%  | 25 - 35 |
+
+
 
 Route 13
 | Pokemon | Method | Day | Night | Level |
