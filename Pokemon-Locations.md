@@ -43,21 +43,21 @@
 Route 6
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| Pidgey     | -       | 40% | 0%  | 15 - 17 |
-| Rattata    | -       | 20% | 30% | 14 - 16 |
-| Abra       | -       | 15% | 20% | 7 - 7 |
-| Jigglypuff | -       | 10% | 25% | 3 - 7 |
-| Pidgeotto  | -       | 5%  | 0%  | 17 - 17 |
-| Meowth     | -       | 10% | 25% | 10 - 16 |
-| Slowpoke   | Surfing | 95% | ?%  | 15 - 15 |
-| Slowbro    | Surfing | 5%  | ?%  | 15 - 20 |
-| Psyduck    | Surfing | 0%  | 95% | 15 - 15 |
-| Golduck    | Surfing | 0%  | 5%  | 15 - 20 |
-| Magikarp    | Old Rod | 100%  | 100%  | 5 - 5 |
-| Poliwag    | Good Rod | 80%  | 20%  | 10 - 10 |
-| Goldeen    | Good Rod | 20%  | 80%  | 10 - 10 |
-| Shellder    | Super Rod | 40%  | 60%  | 15 - 15 |
-| Krabby   | Super Rod | 60%  | 40%  | 15 - 15 |
+| Pidgey     | -         | 40%  | 0%   | 15 - 17 |
+| Rattata    | -         | 20%  | 30%  | 14 - 16 |
+| Abra       | -         | 15%  | 20%  | 7 - 7 |
+| Jigglypuff | -         | 10%  | 25%  | 3 - 7 |
+| Pidgeotto  | -         | 5%   | 0%   | 17 - 17 |
+| Meowth     | -         | 10%  | 25%  | 10 - 16 |
+| Slowpoke   | Surfing   | 95%  | 0%   | 15 - 15 |
+| Slowbro    | Surfing   | 5%   | 0%   | 15 - 20 |
+| Psyduck    | Surfing   | 0%   | 95%  | 15 - 15 |
+| Golduck    | Surfing   | 0%   | 5%   | 15 - 20 |
+| Magikarp   | Old Rod   | 100% | 100% | 5 - 5 |
+| Poliwag    | Good Rod  | 80%  | 20%  | 10 - 10 |
+| Goldeen    | Good Rod  | 20%  | 80%  | 10 - 10 |
+| Shellder   | Super Rod | 40%  | 60%  | 15 - 15 |
+| Krabby     | Super Rod | 60%  | 40%  | 15 - 15 |
 
 
 
@@ -65,17 +65,37 @@ Route 6
 Route 7
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Pidgey     | - | 40% | 0%  | 20 - 22 |
+| Abra       | - | 20% | 35% | 15 - 26 |
+| Rattata    | - | 10% | 20% | 20 - 20 |
+| Pidgeotto  | - | 15% | 0%  | 24 - 24 |
+| Jigglypuff | - | 10% | 40% | 19 - 24 |
+| Growlithe  | - | 5%  | 0%  | 18 - 20 |
+| Vulpix     | - | 0%  | 5%  | 18 - 20 |
 
 Route 8
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Pidgey     | - | 30% | 0%  | 20 - 22 |
+| Abra       | - | 20% | 30% | 15 - 26 |
+| Rattata    | - | 15% | 20% | 20 - 20 |
+| Pidgeotto  | - | 10% | 0%  | 24 - 24 |
+| Kadabra    | - | 5%  | 5%  | 20 - 27 |
+| Jigglypuff | - | 10% | 35% | 19 - 24 |
+| Growlithe  | - | 10% | 0%  | 15 - 18 |
+| Vulpix     | - | 0%  | 10%  | 15 - 18 |
 
 Route 9
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Nidoran  | - | 30% | 15% | 16 - 18 |
+| Nidoran  | - | 30% | 15% | 16 - 18 |
+| Nidorino | - | 5%  | 1% | 18 - 18 |
+| Nidorina | - | 5%  | 1% | 18 - 18 |
+| Spearow  | - | 10% | 10% | 17 - 17 |
+| Fearow   | - | 1%  | 0% | 19 - 19 |
+| Rattata  | - | 15% | 30% | 18 - 18 |
+| Raticate | - | 4%  | 28% | 20 - 20 |
 
 Route 10
 | Pokemon | Method | Day | Night | Level |
@@ -85,7 +105,27 @@ Route 10
 Route 11
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Sandshrew | - | 0%  | 10% | 12 - 15 |
+| Ekans     | - | 10% | 0%  | 12 - 15 |
+| Pidgey    | - | 30% | 10% | 16 - 18 |
+| Pidgeotto | - | 24% | 10% | 18 - 20 |
+| Drowzee   | - | 10% | 24% | 15 - 19 |
+| Rattata   | - | 25% | 35% | 15 - 17 |
+| Raticate  | - | 1%  | 11% | 17 - 17 |
+| Slowpoke   | Surfing   | 95%  | 0%   | 15 - 15 |
+| Slowbro    | Surfing   | 5%   | 0%   | 15 - 20 |
+| Psyduck    | Surfing   | 0%   | 95%  | 15 - 15 |
+| Golduck    | Surfing   | 0%   | 5%   | 15 - 20 |
+| Magikarp  | Old Rod   | 100% | 100% | 5 - 5   |
+| Poliwag   | Good Rod  | 80%  | 20%  | 10 - 10 |
+| Goldeen   | Good Rod  | 20%  | 80%  | 10 - 10 |
+| Krabby    | Super Rod | 40%  | 55%  | 15 - 15 |
+| Shellder  | Super Rod | 55%  | 40%  | 15 - 15 |
+| Tentacool | Super Rod | 0%   | 5%   | 15 - 15 |
+| Horsea    | Super Rod | 5%   | 0%   | 15 - 15 |
+
+
+
 
 Route 12
 | Pokemon | Method | Day | Night | Level |
