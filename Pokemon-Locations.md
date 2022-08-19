@@ -224,7 +224,20 @@ Route 17
 Route 18
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Fearow    | - | 50% | 0%  | 24 |
+| Grimer    | - | 40% | 80% | 26 - 28 |
+| Muk       | - | 4%  | 14% | 29 - 30 |
+| Doduo     | - | 5%  | 5%  | 22 - 26 |
+| Lickitung | - | 1%  | 1%  | 24 - 30 |
+| Horsea     | Surfing | 95% | 0% | 15|
+| Seadra     | Surfing | 5% | 0% | 20 - 25 |
+| Tentacool  | Surfing | 0% | 95% | 15 |
+| Tentacruel | Surfing | 0% | 5% | 20 - 25 |
+| Magikarp  | Old Rod   | 100% | 100% | 5 - 5   |
+| Poliwag   | Good Rod  | 20%  | 80%  | 10 - 10 |
+| Goldeen   | Good Rod  | 80%  | 20%  | 10 - 10 |
+| Krabby    | Super Rod | 40%  | 60%  | 15 - 15 |
+| Shellder  | Super Rod | 60%  | 40%  | 15 - 15 |
 
 Route 19
 | Pokemon | Method | Day | Night | Level |
