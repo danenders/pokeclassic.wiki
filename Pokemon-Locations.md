@@ -100,7 +100,23 @@ Route 9
 Route 10
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Magnemite| - | ?% | ?% | ? - ? |
+| Rattata  | - | ?% | ?% | ? - ? |
+| Raticate | - | ?% | ?% | ? - ? |
+| Nidoran  | - | ?% | ?% | ? - ? |
+| Nidoran  | - | ?% | ?% | ? - ? |
+| Machop   | - | ?% | ?% | ? - ? |
+| Slowpoke   | Surfing   | 95%  | 0%   | 15 - 15 |
+| Slowbro    | Surfing   | 5%   | 0%   | 15 - 20 |
+| Poliwag    | Surfing   | 0%   | 95%  | 15 - 15 |
+| Poliwhirl  | Surfing   | 0%   | 5%   | 15 - 20 |
+| Magikarp   | Old Rod   | 100% | 100% | 5 - 5   |
+| Poliwag    | Good Rod  | 20%  | 80%  | 10 - 10 |
+| Goldeen    | Good Rod  | 80%  | 20%  | 10 - 10 |
+| Horsea     | Super Rod | 40%  | 40%  | 10 - 10 |
+| Slowpoke   | Super Rod | 55%  | 55%  | 15 - 15 |
+| Krabby     | Super Rod | 4%   | 4%   | 15 - 20 |
+| Kingler    | Super Rod | 4%   | 1%   | 20 - 25 |
 
 Route 11
 | Pokemon | Method | Day | Night | Level |
