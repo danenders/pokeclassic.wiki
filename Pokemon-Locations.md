@@ -1,11 +1,11 @@
 ### Routes
-Route 1
+**Route 1**
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
 | Pidgey | - | 70% | 30% | 2 - 7 |
 | Rattata | - | 30% | 70% | 2 - 7 |
 
-Route 2
+**Route 2**
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
 | Rattata | - | 20% | 50% | 3 - 4 |
@@ -13,7 +13,7 @@ Route 2
 | Nidoran ♀| - | 15% | 20% | 4 - 6 |
 | Nidoran ♂ | - | 15% | 20% | 4 - 6 |
 
-Route 3
+**Route 3**
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
 | Spearow| - | 55% | 30% | 8 - 12 |
@@ -21,7 +21,7 @@ Route 3
 | Sandshrew| - | 15% | 20% | 8 - 10 |
 | Mankey | - | 15% | 0% | 9 - 9 |
 
-Route 4
+**Route 4**
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
 | Spearow| - | 55% | 20% | 8 - 12 |
@@ -30,7 +30,7 @@ Route 4
 | Mankey | - | 15% | 0% | 9 - 9 |
 | Ekans | - | 5% | 25% | 6 - 12 |
 
-Route 5
+**Route 5**
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
 | Pidgey | - | 40% | 0% | 15 - 17 |
@@ -43,7 +43,24 @@ Route 5
 Route 6
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Pidgey     | -       | 40% | 0%  | 15 - 17 |
+| Rattata    | -       | 20% | 30% | 14 - 16 |
+| Abra       | -       | 15% | 20% | 7 - 7 |
+| Jigglypuff | -       | 10% | 25% | 3 - 7 |
+| Pidgeotto  | -       | 5%  | 0%  | 17 - 17 |
+| Meowth     | -       | 10% | 25% | 10 - 16 |
+| Slowpoke   | Surfing | 95% | ?%  | 15 - 15 |
+| Slowbro    | Surfing | 5%  | ?%  | 15 - 20 |
+| Psyduck    | Surfing | 0%  | 95% | 15 - 15 |
+| Golduck    | Surfing | 0%  | 5%  | 15 - 20 |
+| Magikarp    | Old Rod | 100%  | 100%  | 5 - 5 |
+| Poliwag    | Good Rod | 80%  | 20%  | 10 - 10 |
+| Goldeen    | Good Rod | 20%  | 80%  | 10 - 10 |
+| Shellder    | Super Rod | 40%  | 60%  | 15 - 15 |
+| Krabby   | Super Rod | 60%  | 40%  | 15 - 15 |
+
+
+
 
 Route 7
 | Pokemon | Method | Day | Night | Level |
