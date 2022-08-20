@@ -417,6 +417,18 @@ Seafoam Islands
 | Squirtle | - | 8%   | -  | 3 - 8 |
 | Jynx     | - | 1%   | -  | 37 |
 
+| Seel     | Surfing | 90% | -  | 20 - 30 |
+| Slowpoke | Surfing | 9%  | -  | 30 - 40 |
+| Lapras   | Surfing | 1%  | -  | 30 - 40 |
+
+| Magikarp  | Old Rod | 100% | 100% | 5 |
+| Goldeen   | Good Rod | 80% | 20% | 10  |
+| Staryu   | Good Rod | 20% | 80% | 10  |
+| Shellder   | Super Rod | 80% | 0%  | 20 - 30 |
+| Seaking   | Super Rod | 20% | 0%  | 20 - 30 |
+| Poliwag   | Super Rod | 0%  | 80% | 20 - 30 |
+| Poliwhirl | Super Rod | 0%  | 20% | 20 - 30 |
+
 Power Plant
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
@@ -435,14 +447,15 @@ Cerulean Cave
 | Wigglytuff | - | 15% | -  | 54 |
 | Rhydon     | - | 8%  | -  | 58 - 60 |
 | Geodude    | - | 2%  | -  | 56 |
-
 | Slowbro    | Surfing | 65%  | -  | 30 - 50 |
 | Slowpoke   | Surfing | 35%  | -  | 40 - 55 |
-
 | Magikarp | Old Rod   | 100% | - | 5 - 5 |
 | Goldeen  | Good Rod  | 60%  | - | 5 - 10 |
 | Poliwag  | Good Rod  | 40%  | - | 5 - 10 |
 | Krabby   | Super Rod | 40%  | - | 20 - 30 |
+| Kingler  | Super Rod | 40%  | - | 20 - 30 |
+| Gyarados | Super Rod | 15%  | - | 20 - 30 |
+| Dratini  | Super Rod | 5%   | - | 20 - 30 |
 
 ### Towns and Cities
 
