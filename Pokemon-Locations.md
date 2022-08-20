@@ -242,17 +242,49 @@ Route 18
 Route 19
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Horsea     | Surfing   | 90%  | 0%   | 15 - 40 |
+| Seadra     | Surfing   | 10%  | 0%   | 30 |
+| Tentacool  | Surfing   | 0%   | 90%  | 15 - 40 |
+| Tentacruel | Surfing   | 0%   | 10%  | 30 |
+| Magikarp   | Old Rod   | 100% | 100% | 5 |
+| Krabby     | Good Rod  | 20%  | 80%  | 10 |
+| Goldeen    | Good Rod  | 80%  | 20%  | 10 |
+| Horsea     | Super Rod | 80%  | 19%  | 15 |
+| Staryu     | Super Rod | 19%  | 80%  | 15 - 20 |
+| Kingler    | Super Rod | 1%   | 1%   | 20 - 25 |
 
 Route 20
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Horsea     | Surfing   | 90%  | 0%   | 15 - 40 |
+| Seadra     | Surfing   | 10%  | 0%   | 30 |
+| Tentacool  | Surfing   | 0%   | 90%  | 15 - 40 |
+| Tentacruel | Surfing   | 0%   | 10%  | 30 |
+| Magikarp   | Old Rod   | 100% | 100% | 5 |
+| Krabby     | Good Rod  | 20%  | 80%  | 10 |
+| Goldeen    | Good Rod  | 80%  | 20%  | 10 |
+| Horsea     | Super Rod | 80%  | 19%  | 15 |
+| Staryu     | Super Rod | 19%  | 80%  | 15 - 20 |
+| Kingler    | Super Rod | 1%   | 1%   | 20 - 25 |
 
 Route 21
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Tangela   | - | 10% | 10% | 28 - 32 |
+| Pidgey    | - | 60% | 0%  | 21 - 23 |
+| Pidgeotto | - | 20% | 0%  | 30 - 32 |
+| Rattata   | - | 0%  | 60% | 21 - 23 |
+| Raticate  | - | 0%  | 20% | 30 - 32 |
+| Horsea     | Surfing   | 90%  | 0%   | 15 - 40 |
+| Seadra     | Surfing   | 10%  | 0%   | 30 |
+| Tentacool  | Surfing   | 0%   | 90%  | 15 - 40 |
+| Tentacruel | Surfing   | 0%   | 10%  | 30 |
+| Magikarp   | Old Rod   | 100% | 100% | 5 |
+| Krabby     | Good Rod  | 20%  | 80%  | 10 |
+| Goldeen    | Good Rod  | 80%  | 20%  | 10 |
+| Horsea     | Super Rod | 80%  | 19%  | 15 |
+| Staryu     | Super Rod | 19%  | 80%  | 15 - 20 |
+| Kingler    | Super Rod | 1%   | 1%   | 20 - 25 |
 
 Route 22
 | Pokemon | Method | Day | Night | Level |
