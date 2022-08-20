@@ -383,6 +383,12 @@ Route 25
 Viridian Forest
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
+| Caterpie  | - | 30% | 20% | 3 - 6 |
+| Weedle    | - | 30% | 20% | 3 - 6 |
+| Metapod   | - | 15% | 25% | 4 - 6 |
+| Kakuna    | - | 15% | 25% | 4 - 6 |
+| Bulbasaur | - | 8%  | 2%  | 4 - 8 |
+| Pikachu   | - | 2%  | 8%  | 3 - 5 |
 
 ### Towns and Cities
 
