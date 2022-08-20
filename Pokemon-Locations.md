@@ -425,6 +425,13 @@ Seafoam Islands
 | Krabby   | Super Rod | 80%  | - | 20 - 30 |
 | Kingler  | Super Rod | 20%  | - | 20 - 30 |
 
+Pokemon Tower
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Pidgey | - | 90% | -% | 18 - 25 |
+| Rattata | - | 9% | -% | 20 - 22 |
+| Haunter | - | 1% | -% | 20 - 25 |
+
 Power Plant
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
