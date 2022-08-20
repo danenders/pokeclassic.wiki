@@ -289,22 +289,100 @@ Route 21
 Route 22
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Mankey  | - | 30% | 0% | 3 - 5 |
+| Nidoran | - | 25% | 35% | 2 - 4 |
+| Nidoran | - | 25% | 35% | 2 - 4 |
+| Rattata | - | 10% | 30% | 3 |
+| Spearow | - | 10% | 0% | 2 - 6 |
+| Slowpoke   | Surfing   | 95%  | 0%   | 15 - 15 |
+| Slowbro    | Surfing   | 5%   | 0%   | 15 - 20 |
+| Psyduck    | Surfing   | 0%   | 95%  | 15 - 15 |
+| Golduck    | Surfing   | 0%   | 5%   | 15 - 20 |
+| Magikarp   | Old Rod   | 100% | 100% | 5 - 5 |
+| Poliwag    | Good Rod  | 20%  | 80%  | 10 - 10 |
+| Goldeen    | Good Rod  | 80%  | 20%  | 10 - 10 |
+| Shellder   | Super Rod | 40%  | 60%  | 15 - 15 |
+| Krabby     | Super Rod | 60%  | 40%  | 15 - 15 |
 
 Route 23
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Fearow    | - | 30% | 10% | 40 - 44 |
+| Ditto     | - | 10% | 30% | 33 - 43 |
+| Ekans     | - | 20% | 0%  | 32 - 34 |
+| Arbok     | - | 5%  | 0%  | 44 |
+| Sandshrew | - | 0   | 20% | 32 - 34 |
+| Sandslash | - | 0%  | 5%  | 44 |
+| Mankey    | - | 30% | 0%  | 36 - 41 |
+| Primeape  | - | 5%  | 0%  | 42 |
+| Drowzee   | - | 0%  | 30% | 36 - 41 |
+| Hypno     | - | 0%  | 5%  | 42 |
+| Slowpoke | Surfing | 90% | 0% | 20 - 40 |
+| Slowbro  | Surfing | 10% | 0% | 30 - 40 |
+| Psyduck  | Surfing | 0% | 90% | 20 - 40 |
+| Golduck  | Surfing | 0% | 10% | 30 - 40 |
+| Magikarp | Old Rod | 100% | 100% | 5 |
+| Goldeen | Good Rod | 80% | 20% |  10 |
+| Poliwag | Good Rod | 20% | 80% | 10  |
+| Seaking | Super Rod | 80% | 0% | 30 - 40 |
+| Poliwhirl | Super Rod | 0% | 80% | 30 - 40 |
+| Gyarados | Super Rod | 15% | 15% | 15 - 25 |
+| Dratini | Super Rod | 5?% | 5?% | 5 - 10 |
 
 Route 24
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Abra       | - | 10% | 10% | 8 - 12 |
+| Bellsprout | - | 55% | 0%  | 12 - 14 |
+| Weepinbell | - | 5%  | 0%  | 14 |
+| Oddish     | - | 0%  | 55% | 12 - 14 |
+| Gloom      | - | 0%  | 5%  | 14 |
+| Pidgey     | - | 29% | 0%  | 13 - 17 |
+| Pidgeotto  | - | 1%  | 0%  | 17 |
+| Venonat    | - | 0%  | 29% | 13 - 17 |
+| Venomoth   | - | 0%  | 1%  | 17 |
+| Goldeen    | Surfing | 90% | 0%  | 5 - 14 |
+| Seaking    | Surfing | 10% | 0%  | 10 - 14 |
+| Poliwag    | Surfing | 0%  | 90% | 5 - 14 |
+| Poliwhirl  | Surfing | 0%  | 10% | 10 - 14 |
+| Magikarp  | Old Rod | 100% | 100% | 5 |
+| Goldeen   | Good Rod | 80% | 20% | 10  |
+| Poliwag   | Good Rod | 20% | 80% | 10  |
+| Goldeen   | Super Rod | 80% | 0%  | 20 - 30 |
+| Seaking   | Super Rod | 19% | 0%  | 20 - 30 |
+| Poliwag   | Super Rod | 0%  | 80% | 20 - 30 |
+| Poliwhirl | Super Rod | 0%  | 19% | 20 - 30 |
+| Dratini   | Super Rod | 1%  | 1%  | 10 - 20 |
+
 
 Route 25
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Abra       | - | 10% | 10% | 8 - 12 |
+| Bellsprout | - | 55% | 0%  | 12 - 14 |
+| Weepinbell | - | 5%  | 0%  | 14 |
+| Oddish     | - | 0%  | 55% | 12 - 14 |
+| Gloom      | - | 0%  | 5%  | 14 |
+| Pidgey     | - | 29% | 0%  | 13 - 17 |
+| Pidgeotto  | - | 1%  | 0%  | 17 |
+| Venonat    | - | 0%  | 29% | 13 - 17 |
+| Venomoth   | - | 0%  | 1%  | 17 |
+| Goldeen    | Surfing | 90% | 0%  | 5 - 14 |
+| Seaking    | Surfing | 10% | 0%  | 10 - 14 |
+| Poliwag    | Surfing | 0%  | 90% | 5 - 14 |
+| Poliwhirl  | Surfing | 0%  | 10% | 10 - 14 |
+| Magikarp  | Old Rod | 100% | 100% | 5 |
+| Goldeen   | Good Rod | 80% | 20% | 10  |
+| Poliwag   | Good Rod | 20% | 80% | 10  |
+| Goldeen   | Super Rod | 80% | 0%  | 20 - 30 |
+| Seaking   | Super Rod | 20% | 0%  | 20 - 30 |
+| Poliwag   | Super Rod | 0%  | 80% | 20 - 30 |
+| Poliwhirl | Super Rod | 0%  | 20% | 20 - 30 |
+
+### Dungeons
+Viridian Forest
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
 
 ### Towns and Cities
 
