@@ -416,18 +416,14 @@ Seafoam Islands
 | Seel     | - | 36%  | -  | 22 - 26 |
 | Squirtle | - | 8%   | -  | 3 - 8 |
 | Jynx     | - | 1%   | -  | 37 |
-
-| Seel     | Surfing | 90% | -  | 20 - 30 |
-| Slowpoke | Surfing | 9%  | -  | 30 - 40 |
-| Lapras   | Surfing | 1%  | -  | 30 - 40 |
-
-| Magikarp  | Old Rod | 100% | 100% | 5 |
-| Goldeen   | Good Rod | 80% | 20% | 10  |
-| Staryu   | Good Rod | 20% | 80% | 10  |
-| Shellder   | Super Rod | 80% | 0%  | 20 - 30 |
-| Seaking   | Super Rod | 20% | 0%  | 20 - 30 |
-| Poliwag   | Super Rod | 0%  | 80% | 20 - 30 |
-| Poliwhirl | Super Rod | 0%  | 20% | 20 - 30 |
+| Seel    | Surfing | 90% | -  | 20 - 30 |
+| Dewgong | Surfing | 9%  | -  | 30 - 40 |
+| Lapras  | Surfing | 1%  | -  | 30 - 40 |
+| Magikarp | Old Rod   | 100% | - | 5 |
+| Shellder | Good Rod  | 40%  | - | 10  |
+| Staryu   | Good Rod  | 60%  | - | 10  |
+| Krabby   | Super Rod | 80%  | - | 20 - 30 |
+| Kingler  | Super Rod | 20%  | - | 20 - 30 |
 
 Power Plant
 | Pokemon | Method | Day | Night | Level |
