@@ -390,13 +390,66 @@ Viridian Forest
 | Bulbasaur | - | 8%  | 2%  | 4 - 8 |
 | Pikachu   | - | 2%  | 8%  | 3 - 5 |
 
+Diglett's Cave
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Diglett  | - | 90% | -  | 15 - 22 |
+| Dugtrio  | - | 10% | -  | 29 - 31 |
+
+Rock Tunnel
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Geodude    | - | 45% | -  | 16 - 17 |
+| Zubat      | - | 30% | -  | 15 - 17 |
+| Machop     | - | 12% | -  | 17 - 21 |
+| Onix       | - | 5%  | -  | 13 - 15 |
+| Charmander | - | 8%  | -  | 3 - 8   |
+
+Seafoam Islands
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Krabby   | - | 20%  | -  | 26 - 28 |
+| Kingler  | - | 10%  | -  | 28 |
+| Zubat    | - | 15%  | -  | 18 - 26 |
+| Golbat   | - | 5%   | -  | 27 |
+| Slowpoke | - | 10%  | -  | 29 |
+| Seel     | - | 36%  | -  | 22 - 26 |
+| Squirtle | - | 8%   | -  | 3 - 8 |
+| Jynx     | - | 1%   | -  | 37 |
+
+Power Plant
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Voltorb   | - | 40% | -  | 33 - 37 |
+| Pikachu   | - | 20% | -  | 20 - 24 |
+| Magnemite | - | 25% | -  | 30 - 35 |
+| Magneton  | - | 10% | -  | 33 - 38 |
+| Raichu    | - | 5%  | -  | 33 - 36 |
+
+Cerulean Cave
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Golbat     | - | 40% | -  | 52 - 57 |
+| Graveller  | - | 20% | -  | 50 |
+| Rhyhorn    | - | 15% | -  | 50 |
+| Wigglytuff | - | 15% | -  | 54 |
+| Rhydon     | - | 8%  | -  | 58 - 60 |
+| Geodude    | - | 2%  | -  | 56 |
+
+| Slowbro    | Surfing | 65%  | -  | 30 - 50 |
+| Slowpoke   | Surfing | 35%  | -  | 40 - 55 |
+
+| Magikarp | Old Rod   | 100% | - | 5 - 5 |
+| Goldeen  | Good Rod  | 60%  | - | 5 - 10 |
+| Poliwag  | Good Rod  | 40%  | - | 5 - 10 |
+| Krabby   | Super Rod | 40%  | - | 20 - 30 |
+
 ### Towns and Cities
 
 Pallet Town
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
 | Magikarp | Old Rod | 100% | 0% | 5 - 10 |
-| Tentacool | Old Rod | 0% | 100% | 5 - 10 |
 | ? | Good Rod | 60% | 0% | 5 - 15 |
 | ? | Good Rod | 20% | 0% | 5 - 15 |
-| ? | Good Rod | 20% | 0% | 5 - 15 |
+
