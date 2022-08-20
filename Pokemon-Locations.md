@@ -428,9 +428,20 @@ Seafoam Islands
 Pokemon Tower
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| Pidgey | - | 90% | -% | 18 - 25 |
-| Rattata | - | 9% | -% | 20 - 22 |
+| Gastly | - | 90% | -% | 18 - 25 |
+| Cubone | - | 9% | -% | 20 - 22 |
 | Haunter | - | 1% | -% | 20 - 25 |
+
+Pokemon Mansion
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Ponyta    | - | 40% | -% | 28 - 34 |
+| Grimer    | - | 30% | -% | 30 - 32 |
+| Vulpix    | - | 10% | -% | 34 |
+| Growlithe | - | 10% | -% | 34 |
+| Koffing   | - | 5% | -% | 30 |
+| Muk       | - | 4% | -% | 37 |
+| Vulpix    | - | 1% | -% | 39 |
 
 Power Plant
 | Pokemon | Method | Day | Night | Level |
