@@ -166,7 +166,26 @@ Route 12
 Route 13
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| ? | - | ?% | ?% | ? - ? |
+| Bellsprout | - | 30% | 8%  | 25 - 27 |
+| Weepinbell | - | 5%  | 1%  | 29 |
+| Farfetch'd | - | 10% | 0%  | 26 - 31 |
+| Pidgey     | - | 25% | 15% | 28 |
+| Pidgeotto  | - | 20% | 10% | 28 |
+| Oddish     | - | 8%  | 30%  | 25 - 27 |
+| Gloom      | - | 1%  | 5% | 29 |
+| Ditto      | - | 1%  | 1% | 25 |
+| Venonat    | - | 0%  | 30% | 24 - 26 |
+| Slowpoke   | Surfing   | 95%  | 0%   | 15 |
+| Slowbro    | Surfing   | 5%   | 0%   | 15 - 20 |
+| Tentacool  | Surfing   | 0%   | 95%  | 15 |
+| Tentacruel | Surfing   | 0%   | 5%   | 15 - 20 |
+| Magikarp   | Old Rod   | 100% | 100% | 5   |
+| Poliwag    | Good Rod  | 20%  | 80%  | 10 |
+| Goldeen    | Good Rod  | 80%  | 20%  | 10 |
+| Horsea     | Super Rod | 60%  | 0%   | 20 - 25 |
+| Seadra     | Super Rod | 40%  | 0%   | 25 - 35 |
+| Tentacool  | Super Rod | 0%   | 60%  | 20 - 25 |
+| Tentacruel | Super Rod | 0%   | 40%  | 25 - 35 |
 
 Route 14
 | Pokemon | Method | Day | Night | Level |
