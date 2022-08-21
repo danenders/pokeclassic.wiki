@@ -472,7 +472,14 @@ Pokemon Mansion
 Victory Road
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-|      | - | % | - | ? |
+|  Graveller | - | 20% | - | 44 |
+|  Machoke   | - | 20% | - | 39 - 42 |
+|  Golbat    | - | 20% | - | 39 |
+|  Onix      | - | 15% | - | 45 - 47 |
+|  Marowak   | - | 10% | - | 40 |
+|  Geodude   | - | 5%  | - | 31 - 31 |
+|  Machop    | - | 5%  | - | 30 |
+|  Zubat     | - | 5%  | - | 44 |
 
 Power Plant
 | Pokemon | Method | Day | Night | Level |
