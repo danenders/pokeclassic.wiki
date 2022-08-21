@@ -85,8 +85,8 @@ Route 8
 Route 9
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| Nidoran  | - | 30% | 15% | 16 - 18 |
-| Nidoran  | - | 30% | 15% | 16 - 18 |
+| Nidoran ♂ | - | 30% | 15% | 16 - 18 |
+| Nidoran ♀ | - | 30% | 15% | 16 - 18 |
 | Nidorino | - | 5%  | 1% | 18 - 18 |
 | Nidorina | - | 5%  | 1% | 18 - 18 |
 | Spearow  | - | 10% | 10% | 17 - 17 |
@@ -100,8 +100,8 @@ Route 10
 | Magnemite| - | ?% | ?% | ? - ? |
 | Rattata  | - | ?% | ?% | ? - ? |
 | Raticate | - | ?% | ?% | ? - ? |
-| Nidoran  | - | ?% | ?% | ? - ? |
-| Nidoran  | - | ?% | ?% | ? - ? |
+| Nidoran ♂  | - | ?% | ?% | ? - ? |
+| Nidoran ♀  | - | ?% | ?% | ? - ? |
 | Machop   | - | ?% | ?% | ? - ? |
 | Slowpoke   | Surfing   | 95%  | 0%   | 15 - 15 |
 | Slowbro    | Surfing   | 5%   | 0%   | 15 - 20 |
@@ -306,8 +306,8 @@ Route 22
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
 | Mankey  | - | 30% | 0% | 3 - 5 |
-| Nidoran | - | 25% | 35% | 2 - 4 |
-| Nidoran | - | 25% | 35% | 2 - 4 |
+| Nidoran ♂ | - | 25% | 35% | 2 - 4 |
+| Nidoran ♀ | - | 25% | 35% | 2 - 4 |
 | Rattata | - | 10% | 30% | 3 |
 | Spearow | - | 10% | 0% | 2 - 6 |
 | Slowpoke   | Surfing   | 95%  | 0%   | 15 - 15 |
@@ -509,6 +509,73 @@ Cerulean Cave
 | Kingler  | Super Rod | 40%  | - | 20 - 30 |
 | Gyarados | Super Rod | 15%  | - | 20 - 30 |
 | Dratini  | Super Rod | 5%   | - | 20 - 30 |
+
+### Safari Zone
+
+Center
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Nidoran ♂  | - | 20%  | - | 14 |
+| Nidoran ♀  | - | 20%  | - | 36 |
+| Rhyhorn    | - | 10%  | - | 20 |
+| Nidorino   | - | 10%  | - | 23 |
+| Exeggcute  | - | 15%  | - | 24 |
+| Parasect   | - | 15%  | - | 27 - 32 |
+| Tangela    | - | 4%   | - | 22 |
+| Paras      | - | 5%   | - | 27 |
+| Chansey    | - | 1%   | - | 7 |
+
+East
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Nidoran ♂  | - | 25%  | - | 21 |
+| Nidoran ♀  | - | 15%  | - | 29 |
+| Cubone     | - | 10%  | - | 19 |
+| Nidorina   | - | 10%  | - | 32 |
+| Exeggcute  | - | 20%  | - | 22 - 26 |
+| Tauros     | - | 10%  | - | 21 |
+| Chansey    | - | 4%   | - | 21 |
+| Marowak    | - | 5%   | - | 24 |
+| Scyther    | - | 1%   | - | 15 |
+
+North
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Nidoran ♂  | - | 20%  | - | 36 |
+| Nidoran ♀  | - | 20%  | - | 14 |
+| Nidorina   | - | 10%   | - | 23 |
+| Rhyhorn    | - | 10%   | - | 25 |
+| Exeggcute   | - | 15%   | - | 20 |
+| Kangaskhan    | - | 15%   | - | 28 - 33 |
+| Cubone    | - | 5%   | - | 16 |
+| Scyther    | - | 4%   | - | 25 |
+| Pinsir    | - | 1%   | - | 15 |
+
+
+North
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Nidoran ♂  | - | 25%  | - | 29 |
+| Nidoran ♀  | - | 15%  | - | 21 |
+| Nidorino   | - | 10%  | - | 32 |
+| Exeggcute  | - | 20%  | - | 22-26|
+| Cubone  | - | 10%  | - | 19 |
+| Tauros  | - | 10%  | - | 21 | 
+| Marowak  | - | 5%  | - | 24 |
+| Pinsir  | - | 4%  | - | 25 |
+| Tangela  | - | 1%  | - | 27 |
+
+All Areas
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Slowbro    | Surfing | 95%  | -  | 20 - 40 |
+| Slowpoke   | Surfing | 5%   | -  | 20 - 40 |
+| Magikarp | Old Rod   | 100% | - | 5 - 5 |
+| Poliwag  | Good Rod  | 40%  | - | 5 - 15 |
+| Goldeen  | Super Rod | 55%  | - | 15 - 25 |
+| Seaking  | Super Rod | 40%  | - | 20 - 30 |
+| Dratini  | Super Rod | 4%   | - | 15 - 25 |
+| Dragonair  | Super Rod | 1%   | - | 25 - 35 |
 
 ### Towns and Cities
 
