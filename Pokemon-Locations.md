@@ -515,7 +515,88 @@ Cerulean Cave
 Pallet Town
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| Magikarp | Old Rod | 100% | 0% | 5 - 10 |
-| ? | Good Rod | 60% | 0% | 5 - 15 |
-| ? | Good Rod | 20% | 0% | 5 - 15 |
+| Horsea     | Surfing   | 90%  | 0%   | 15 - 40 |
+| Seadra     | Surfing   | 10%  | 0%   | 30 |
+| Tentacool  | Surfing   | 0%   | 90%  | 15 - 40 |
+| Tentacruel | Surfing   | 0%   | 10%  | 30 |
+| Magikarp   | Old Rod   | 100% | 100% | 5 |
+| Krabby     | Good Rod  | 20%  | 80%  | 10 |
+| Goldeen    | Good Rod  | 80%  | 20%  | 10 |
+| Horsea     | Super Rod | 80%  | 19%  | 15 |
+| Staryu     | Super Rod | 19%  | 80%  | 15 - 20 |
+| Kingler    | Super Rod | 1%   | 1%   | 20 - 25 |
 
+Viridian City
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Slowpoke   | Surfing   | 95%  | 0%   | 15 - 15 |
+| Slowbro    | Surfing   | 5%   | 0%   | 15 - 20 |
+| Psyduck    | Surfing   | 0%   | 95%  | 15 - 15 |
+| Golduck    | Surfing   | 0%   | 5%   | 15 - 20 |
+| Magikarp   | Old Rod   | 100% | 100% | 5 - 5 |
+| Poliwag    | Good Rod  | 20%  | 80%  | 10 - 10 |
+| Goldeen    | Good Rod  | 80%  | 20%  | 10 - 10 |
+| Shellder   | Super Rod | 40%  | 60%  | 15 - 15 |
+| Krabby     | Super Rod | 60%  | 40%  | 15 - 15 |
+
+Cerulean City
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Goldeen    | Surfing | 90% | 0%  | 5 - 14 |
+| Seaking    | Surfing | 10% | 0%  | 10 - 14 |
+| Poliwag    | Surfing | 0%  | 90% | 5 - 14 |
+| Poliwhirl  | Surfing | 0%  | 10% | 10 - 14 |
+| Magikarp  | Old Rod | 100% | 100% | 5 |
+| Goldeen   | Good Rod | 80% | 20% | 10  |
+| Poliwag   | Good Rod | 20% | 80% | 10  |
+| Goldeen   | Super Rod | 80% | 0%  | 20 - 30 |
+| Seaking   | Super Rod | 19% | 0%  | 20 - 30 |
+| Poliwag   | Super Rod | 0%  | 80% | 20 - 30 |
+| Poliwhirl | Super Rod | 0%  | 19% | 20 - 30 |
+| Dratini   | Super Rod | 1%  | 1%  | 10 - 20 |
+
+Vermilion City
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Horsea     | Surfing   | 90%  | 0%   | 15 - 40 |
+| Seadra     | Surfing   | 10%  | 0%   | 30 |
+| Tentacool  | Surfing   | 0%   | 90%  | 15 - 40 |
+| Tentacruel | Surfing   | 0%   | 10%  | 30 |
+| Magikarp   | Old Rod   | 100% | 100% | 5 |
+| Krabby     | Good Rod  | 20%  | 80%  | 10 |
+| Goldeen    | Good Rod  | 80%  | 20%  | 10 |
+| Horsea     | Super Rod | 80%  | 19%  | 15 |
+| Staryu     | Super Rod | 19%  | 80%  | 15 - 20 |
+| Kingler    | Super Rod | 1%   | 1%   | 20 - 25 |
+
+Celadon City
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Magikarp   | Old Rod   | 100% | 100% | 5 |
+| Poliwag    | Good Rod  | 20%  | 80%  | 10 |
+| Goldeen    | Good Rod  | 80%  | 20%  | 10 |
+| Poliwhirl  | Super Rod | 20%  | 80%  | 23 - 23 |
+| Slowpoke   | Super Rod | 80%   | 20% | 15 - 15 |
+
+Fuchsia City
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Magikarp   | Old Rod   | 100% | 100% | 5 |
+| Poliwag    | Good Rod  | 20%  | 80%  | 10 |
+| Goldeen    | Good Rod  | 80%  | 20%  | 10 |
+| Poliwhirl  | Super Rod | 20%  | 80%  | 23 - 23 |
+| Slowpoke   | Super Rod | 80%   | 20% | 15 - 15 |
+
+Cinnabar Island
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Horsea     | Surfing   | 90%  | 0%   | 15 - 40 |
+| Seadra     | Surfing   | 10%  | 0%   | 30 |
+| Tentacool  | Surfing   | 0%   | 90%  | 15 - 40 |
+| Tentacruel | Surfing   | 0%   | 10%  | 30 |
+| Magikarp   | Old Rod   | 100% | 100% | 5 |
+| Krabby     | Good Rod  | 20%  | 80%  | 10 |
+| Goldeen    | Good Rod  | 80%  | 20%  | 10 |
+| Horsea     | Super Rod | 80%  | 19%  | 15 |
+| Staryu     | Super Rod | 19%  | 80%  | 15 - 20 |
+| Kingler    | Super Rod | 1%   | 1%   | 20 - 25 |
