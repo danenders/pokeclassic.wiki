@@ -59,9 +59,6 @@ Route 6
 | Shellder   | Super Rod | 40%  | 60%  | 15 - 15 |
 | Krabby     | Super Rod | 60%  | 40%  | 15 - 15 |
 
-
-
-
 Route 7
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
@@ -409,6 +406,15 @@ Viridian Forest
 | Bulbasaur | - | 8%  | 2%  | 4 - 8 |
 | Pikachu   | - | 2%  | 8%  | 3 - 5 |
 
+Mt. Moon
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+| Zubat      | - | 60% | - | 6 - 11 |
+| Geodude    | - | 20% | - | 10 |
+| Paras      | - | 10% | - | 8|
+| Sandshrew  | - | 8%  | - | 12 |
+| Clefairy   | - | 2%  | - | 11 |
+
 Diglett's Cave
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
@@ -455,19 +461,26 @@ Pokemon Mansion
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
 | Ponyta    | - | 40% | -% | 28 - 34 |
-| Grimer    | - | 30% | -% | 30 - 32 |
+| Grimer    | - | 20% | -% | 30 - 32 |
+| Grimer    | - | 10% | -% | 34 - 38 |
 | Vulpix    | - | 10% | -% | 34 |
 | Growlithe | - | 10% | -% | 34 |
 | Koffing   | - | 5% | -% | 30 |
 | Muk       | - | 4% | -% | 37 |
 | Vulpix    | - | 1% | -% | 39 |
 
+Victory Road
+| Pokemon | Method | Day | Night | Level |
+| --- | --- | --- |  --- | --- |
+|      | - | % | - | ? |
+
 Power Plant
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
-| Voltorb   | - | 40% | -  | 33 - 37 |
+| Voltorb   | - | 30% | -  | 33 - 37 |
 | Pikachu   | - | 20% | -  | 20 - 24 |
 | Magnemite | - | 25% | -  | 30 - 35 |
+| Electabuzz  | - | 10% | -  | 33 - 36 |
 | Magneton  | - | 10% | -  | 33 - 38 |
 | Raichu    | - | 5%  | -  | 33 - 36 |
 
