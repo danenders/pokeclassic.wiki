@@ -127,9 +127,10 @@ Route 10
 | Nidoran ♀  | - | ?% | ?% | ? - ? |
 | Machop   | - | ?% | ?% | ? - ? |
 | Slowpoke   | Surfing   | 95%  | 0%   | 15 - 15 |
-| Slowbro    | Surfing   | 5%   | 0%   | 15 - 20 |
+| Slowbro    | Surfing   | 4%   | 0%   | 15 - 20 |
 | Poliwag    | Surfing   | 0%   | 95%  | 15 - 15 |
-| Poliwhirl  | Surfing   | 0%   | 5%   | 15 - 20 |
+| Poliwhirl  | Surfing   | 0%   | 4%   | 15 - 20 |
+| Dratini  | Surfing   | 1%   | 1%   | 15 - 20 |
 | Magikarp   | Old Rod   | 100% | 100% | 5 - 5   |
 | Poliwag    | Good Rod  | 20%  | 80%  | 10 - 10 |
 | Goldeen    | Good Rod  | 80%  | 20%  | 10 - 10 |
@@ -366,7 +367,7 @@ Route 23
 | Seaking | Super Rod | 80% | 0% | 30 - 40 |
 | Poliwhirl | Super Rod | 0% | 80% | 30 - 40 |
 | Gyarados | Super Rod | 15% | 15% | 15 - 25 |
-| Dratini | Super Rod | 5?% | 5?% | 5 - 10 |
+| Dratini | Super Rod | 5% | 5% | 5 - 10 |
 
 Route 24
 | Pokemon | Method | Day | Night | Level |
