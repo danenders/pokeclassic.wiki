@@ -8,21 +8,3 @@ _Information related to playing PokéClassic_
 * Partner Pokémon
 * Daily Events
 * New Content
-
-## Branches
-_Information related to building PokéClassic_
-
-
-Customized Branches:
-* **[FRLG Tiles](https://github.com/danenders/pokeclassic/wiki/FRLG-Tiles)**: Rebuild Kanto in Emerald!
-* **Merp's Lighting**
-* **Costumes**  
-* **Surfing Pokemon**
-* **Dexnav** 
-
-Other Feature Branches:
-* **Battle Engine**
-* **Debug**
-
-
-
