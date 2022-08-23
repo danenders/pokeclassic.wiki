@@ -3,7 +3,6 @@
 
 **Wild Pokemon**: 105
 > These Pokemon can be found in the wild, and their locations and availability are recorded on the tables below.
-> Hidden Pokemon: 65 of the Wild Pokemon can also be as "Hidden Pokemon" in some routes. These locations and rates are not recorded below, so use your skills (and your DexNav) to find them!
 
 **Evolution Pokemon**: 33
 > These Pokemon can be only be obtained via evolution. For trade evolutions, alternative methods have been provided.
