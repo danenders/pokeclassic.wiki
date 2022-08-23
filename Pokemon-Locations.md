@@ -226,9 +226,10 @@ Route 15
 | Weepinbell | - | 30% | 0%  | 30 |
 | Oddish     | - | 0%  | 50% | 26 - 28 |
 | Gloom      | - | 0%  | 30% | 30 |
-| Pidgeotto  | - | 19% | 0%  | 30 |
-| Venonat    | - | 1%  | 19% | 24 - 27 |
-| Venomoth   | - | ?%  | 1%  | 30 |
+| Pidgeotto  | - | 18% | 0%  | 30 |
+| Venonat    | - | 1%  | 18% | 24 - 27 |
+| Venomoth   | - | 0%  | 1%  | 30 |
+| Tauros   | - | 1%  | 1%  | 30 |
 
 Route 16
 | Pokemon | Method | Day | Night | Level |
@@ -250,7 +251,7 @@ Route 17
 | Fearow  | - | 20% | 0%  | 27 - 29 |
 | Grimer  | - | 0%  | 24% | 28 - 32 |
 | Muk     | - | 0%  | 5%  | 29 |
-| Chansey | - | 1%  | 1%  | 28 - 32 |
+| Eevee | - | 1%  | 1%  | 28 - 32 |
 | Slowpoke   | Surfing   | 95%  | 0%   | 15 - 15 |
 | Slowbro    | Surfing   | 5%   | 0%   | 15 - 20 |
 | Psyduck    | Surfing   | 0%   | 95%  | 15 - 15 |
