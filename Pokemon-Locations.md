@@ -1,3 +1,27 @@
+### Available Pokemon
+> PokeClassic is focused on a nostalgic gen 1 experience. Currently, only the original 151 are available to be found in game. However, Pokemon locations and availability have been altered to reflect the modernized gameplay.
+
+**Wild Pokemon**: 105
+> These Pokemon can be found in the wild, and their locations and availability are recorded on the tables below.
+> Hidden Pokemon: 65 of the Wild Pokemon can also be as "Hidden Pokemon" in some routes. These locations and rates are not recorded below, so use your skills (and your DexNav) to find them!
+
+**Evolution Pokemon**: 33
+> These Pokemon can be only be obtained via evolution. For trade evolutions, alternative methods have been provided.
+
+**Limited Pokemon**: 8
+> These Pokemon can be only be obtained via in game events or encounters. However, these methods may be repeatable in some cases.
+
+**Legendary Pokemon**: 5
+> These Pokemon can be only be obtained once, via special in game encounters. They are truly unique!
+
+**Partner Pokemon**: 1 (not included in Dex total)
+> You have a special bond with your starter, and it is not quite like the others of its kind.
+
+
+
+
+
+
 ### Routes
 **Route 1**
 | Pokemon | Method | Day | Night | Level |
