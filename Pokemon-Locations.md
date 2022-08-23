@@ -520,7 +520,7 @@ Cerulean Cave
 | Golbat     | - | 40% | -  | 52 - 57 |
 | Graveller  | - | 20% | -  | 50 |
 | Rhyhorn    | - | 15% | -  | 50 |
-| Wigglytuff | - | 15% | -  | 54 |
+| Kangaskhan | - | 15% | -  | 54 |
 | Rhydon     | - | 8%  | -  | 58 - 60 |
 | Geodude    | - | 2%  | -  | 56 |
 | Slowbro    | Surfing | 65%  | -  | 30 - 50 |
