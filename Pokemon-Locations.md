@@ -165,13 +165,14 @@ Route 12
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
 | Bellsprout | - | 30% | 9%  | 25 - 27 |
-| Weepinbell | - | 5%  | 1%  | 29 - 29 |
+| Weepinbell | - | 5%  | 0%  | 29 - 29 |
 | Farfetch'd | - | 10% | 0%  | 26 - 31 |
 | Pidgey     | - | 25% | 15% | 28 - 28 |
 | Pidgeotto  | - | 20% | 10% | 28 - 28 |
 | Oddish     | - | 9%  | 30%  | 25 - 27 |
-| Gloom      | - | 1%  | 5% | 29 - 29 |
+| Gloom      | - | 0%  | 5% | 29 - 29 |
 | Venonat    | - | 0%  | 30% | 24 - 26 |
+| Pinsir    | - | 1%  | 1% | 24 - 29 |
 | Slowpoke   | Surfing   | 95%  | 0%   | 15 - 15 |
 | Slowbro    | Surfing   | 5%   | 0%   | 15 - 20 |
 | Tentacool  | Surfing   | 0%   | 95%  | 15 - 15 |
@@ -188,14 +189,15 @@ Route 13
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
 | Bellsprout | - | 30% | 8%  | 25 - 27 |
-| Weepinbell | - | 5%  | 1%  | 29 |
+| Weepinbell | - | 5%  | 0%  | 29 |
 | Farfetch'd | - | 10% | 0%  | 26 - 31 |
 | Pidgey     | - | 25% | 15% | 28 |
 | Pidgeotto  | - | 20% | 10% | 28 |
 | Oddish     | - | 8%  | 30%  | 25 - 27 |
-| Gloom      | - | 1%  | 5% | 29 |
+| Gloom      | - | 0%  | 5% | 29 |
 | Ditto      | - | 1%  | 1% | 25 |
 | Venonat    | - | 0%  | 30% | 24 - 26 |
+| Scyther    | - | 1%  | 1% | 24 - 29
 | Slowpoke   | Surfing   | 95%  | 0%   | 15 |
 | Slowbro    | Surfing   | 5%   | 0%   | 15 - 20 |
 | Tentacool  | Surfing   | 0%   | 95%  | 15 |
