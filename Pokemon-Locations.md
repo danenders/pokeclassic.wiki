@@ -353,10 +353,11 @@ Route 23
 | Arbok     | - | 5%  | 0%  | 44 |
 | Sandshrew | - | 0   | 20% | 32 - 34 |
 | Sandslash | - | 0%  | 5%  | 44 |
-| Mankey    | - | 30% | 0%  | 36 - 41 |
+| Mankey    | - | 20% | 0%  | 36 - 41 |
 | Primeape  | - | 5%  | 0%  | 42 |
-| Drowzee   | - | 0%  | 30% | 36 - 41 |
+| Drowzee   | - | 0%  | 20% | 36 - 41 |
 | Hypno     | - | 0%  | 5%  | 42 |
+| Exeggcute | - | 10%  | 10%  | 41 - 46 |
 | Slowpoke | Surfing | 90% | 0% | 20 - 40 |
 | Slowbro  | Surfing | 10% | 0% | 30 - 40 |
 | Psyduck  | Surfing | 0% | 90% | 20 - 40 |
