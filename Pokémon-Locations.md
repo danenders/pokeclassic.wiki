@@ -457,6 +457,8 @@ Rock Tunnel
 | Machop     | - | 12% | -  | 17 - 21 |
 | Onix       | - | 5%  | -  | 13 - 15 |
 | Charmander | - | 8%  | -  | 3 - 8   |
+| Geodude | Rock Smash | 95% | - | 5 - 30 |
+| Graveler | Rock Smash | 5% | - | 25 - 40 |
 
 Seafoam Islands
 | Pokemon | Method | Day | Night | Level |
