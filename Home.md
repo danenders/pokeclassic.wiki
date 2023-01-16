@@ -6,5 +6,5 @@ _Information related to playing PokéClassic_
 * [Pokémon Locations](https://github.com/danenders/pokeclassic/wiki/Pokemon-Locations)
 * [Item Locations](https://github.com/danenders/pokeclassic/wiki/Item-Locations)
 * Partner Pokémon
-* Daily Events
+* [Daily Events](https://github.com/danenders/pokeclassic/wiki/Daily-Events)
 * New Content
