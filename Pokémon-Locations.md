@@ -442,12 +442,18 @@ Mt. Moon
 | Paras      | - | 10% | - | 8|
 | Sandshrew  | - | 8%  | - | 12 |
 | Clefairy   | - | 2%  | - | 11 |
+| Geodude    | Rock Smash | 95% | - | 5-15 |
+| Sandshrew  | Rock Smash | 5%  | - | 5-15 |
 
 Diglett's Cave
 | Pokemon | Method | Day | Night | Level |
 | --- | --- | --- |  --- | --- |
 | Diglett  | - | 90% | -  | 15 - 22 |
 | Dugtrio  | - | 10% | -  | 29 - 31 |
+| Geodude    | Rock Smash | 60% | - | 15-25 |
+| Diglett  | Rock Smash | 30% | -  | 15 - 22 |
+| Sandshrew  | Rock Smash | 9%  | - | 15-20 |
+| Dugtrio  | Rock Smash | 1% | -  | 29 - 31 |
 
 Rock Tunnel
 | Pokemon | Method | Day | Night | Level |
@@ -510,6 +516,9 @@ Victory Road
 |  Geodude   | - | 5%  | - | 31 - 31 |
 |  Machop    | - | 5%  | - | 30 |
 |  Zubat     | - | 5%  | - | 44 |
+| Sandshrew  | Rock Smash | 60%  | - | 25 - 40 |
+| Dugtrio  | Rock Smash | 35% | -  | 25 - 40 |
+| Dugtrio  | Rock Smash | 5% | -  | 25 - 40 |
 
 Power Plant
 | Pokemon | Method | Day | Night | Level |
