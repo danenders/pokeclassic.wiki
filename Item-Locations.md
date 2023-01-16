@@ -62,6 +62,8 @@
 
 
 ### Battle Items
+> The following list contains all held items available in PokeClassic. Some items may have alternate methods in addition to what is listed here, but the method listed here is the most likely way you can find these in the game.
+
 | Item | Location | Method |
 | --- | --- | --- |
 | Bright Powder | Battle Frontier | BP Exchange |
