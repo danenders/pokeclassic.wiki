@@ -93,7 +93,7 @@
 | Dragon Fang | Multiple | Held by wild Pokemon |
 | Metal Powder | Multiple | Held by wild Pokemon |
 | Thick Club | Multiple | Held by wild Pokemon |
-| Stick | Vermilion City | Held by a trade Pokemon |
+| Stick | Multiple | Held by wild Pokemon |
 | Smoke Ball | --- | --- |
 | Metal Coat | --- | --- |
 | Miracle Seed | --- | --- |
