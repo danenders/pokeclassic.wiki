@@ -33,29 +33,29 @@
 | 30 | SHADOW_BALL | xxx | xxx |
 | 31 | BRICK_BREAK | xxx | xxx |
 | 32 | Double Team  | Safari Zone | Find |
-| 33 | REFLECT | xxx | xxx |
-| 34 | SHOCK_WAVE| xxx | xxx |
+| 33 | Reflect | Celadon City | Gift |
+| 34 | Shock Wave | Vermilion City | Gift |
 | 35 | FLAMETHROWER | xxx | xxx |
 | 36 | SLUDGE_BOMB | xxx | xxx |
-| 37 | SANDSTORM | xxx | xxx |
-| 38 | FIRE_BLAST | xxx | xxx |
-| 39 | ROCK_TOMB | xxx | xxx |
+| 37 | Sandstorm | Victory Road | Find |
+| 38 | Fire Blast | Cinnabar Island | Gift |
+| 39 | Rock Tomb | Pewter City | Gift |
 | 40 | AERIAL_ACE | xxx | xxx |
 | 41 | TORMENT | xxx | xxx |
 | 42 | FACADE | xxx | xxx |
-| 43 | SECRET_POWER | xxx | xxx |
-| 44 | REST | xxx | xxx |
+| 43 | Secret Power | Celadon City | Purchase |
+| 44 | Rest | S.S. Anne | Find |
 | 45 | ATTRACT | xxx | xxx |
-| 46 | THIEF | xxx | xxx |
+| 46 | Thief | Mt. Moon | Find |
 | 47 | STEEL_WING| xxx | xxx |
 | 48 | SKILL_SWAP | xxx | xxx |
-| 49 |SNATCH  | xxx | xxx |
-| 50 | OVERHEAT | xxx | xxx |
-| HM01 | Cut | xxx | xxx |
-| HM02 | Fly | xxx | xxx |
-| HM03 | Surf | xxx | xxx |
-| HM04 | Strength | xxx | xxx |
-| HM05 | Flash | xxx | xxx |
+| 49 | Snatch  | Rocket Hideout | Find |
+| 50 | Overheat | Victory Road | Find |
+| HM01 | Cut | S.S. Anne | Cut |
+| HM02 | Fly | Route 16 | Fly |
+| HM03 | Surf | Safari Zone | Gift |
+| HM04 | Strength | Fuchsia City | Gift |
+| HM05 | Flash | Route 2 | Gift |
 | HM06 | Rock Slide | Route 4 | Gift |
 | HM07 | Waterfall | ?? | ?? |
 | HM08 | Dive | ?? | ?? |
