@@ -13,7 +13,7 @@
 | 10 | Hidden Power | xxx | xxx |
 | 11 | Sunny Day | Safari Zone | Find |
 | 12 | Taunt | Rocket Hideout | Find |
-| 13 | ICE_BEAM | xxx | xxx |
+| 13 | Ice Beam | Rocket Hideout | Purchase |
 | 14 | Blizzard | Pokemon Mansion | Find |
 | 15 | Hyper Beam | Celadon City | Purchase |
 | 16 | Light Screen | Celadon City | Gift |
@@ -23,20 +23,20 @@
 | 20 | Safeguard | Celadon City | Gift |
 | 21 | Frustration | Rocket Hideout | Find |
 | 22 | Solar Beam | Pokemon Mansion | Find |
-| 23 | IRON_TAIL | xxx | xxx |
-| 24 | THUNDERBOLT | xxx | xxx |
+| 23 | Iron Tail | Rocket Hideout | Purchase |
+| 24 | Thunderbolt | Rocket Hideout | Purchase |
 | 25 | Thunder | Power Plant | Find |
 | 26 | Earthquake | Viridian City | Gift |
 | 27 | Return | Route 12 | Gift |
 | 28 | Dig | Cerulean City | Gift |
 | 29 | Psychic| Saffron City | Gift |
-| 30 | SHADOW_BALL | xxx | xxx |
+| 30 | Shadow Ball | Rocket Hideout | Purchase |
 | 31 | Brick Break | S.S Anne / Celadon City | Find / Purchase |
 | 32 | Double Team  | Safari Zone | Find |
 | 33 | Reflect | Celadon City | Gift |
 | 34 | Shock Wave | Vermilion City | Gift |
-| 35 | FLAMETHROWER | xxx | xxx |
-| 36 | SLUDGE_BOMB | xxx | xxx |
+| 35 | Flamethrower | Rocket Hideout | Purchase |
+| 36 | Sludge Bomb | Rocket Hideout | Purchase |
 | 37 | Sandstorm | Victory Road | Find |
 | 38 | Fire Blast | Cinnabar Island | Gift |
 | 39 | Rock Tomb | Pewter City | Gift |
