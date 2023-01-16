@@ -61,4 +61,29 @@
 | HM08 | Dive | ?? | ?? |
 
 
+### Battle Items
+| Item | Location | Method |
+| --- | --- | --- |
+| Bright Powder | Battle Frontier | BP Exchange |
+| White Herb | Battle Frontier | BP Exchange |
+| Macho Brace | Viridian Gym | Find |
+| EXP Share | Route 15 | Gift |
+| Quick Claw | Battle Frontier | BP Exchange |
+| Soothe Bell | Pokemon Tower | Find |
+| Mental Herb | Battle Frontier | BP Exchange |
+| Silver Powder | Multiple | Held by wild Pokemon |
+| Leftovers | Battle Frontier | BP Exchange |
+| Choice Band | Battle Frontier | BP Exchange |
+| King's Rock | Battle Frontier | BP Exchange |
+| Focus Band | Battle Frontier | BP Exchange |
+| Scope Lens | Battle Frontier | BP Exchange |
+| Amulet Coin | Route 16 | Gift |
+| Cleanse Tag | Pokemon Tower | Find |
+| Everstone | Route 10 | Gift |
+| Lucky Egg | Multiple | Held by wild Pokemon |
+| Light Ball | Power Plant | Find |
+| Soft Sand | Multiple | Held by wild Pokemon |
+| Hard Stone | Multiple | Held by wild Pokemon |
 
+| Smoke Ball | --- | --- |
+| Metal Coat | --- | --- |
