@@ -84,6 +84,51 @@
 | Light Ball | Power Plant | Find |
 | Soft Sand | Multiple | Held by wild Pokemon |
 | Hard Stone | Multiple | Held by wild Pokemon |
-
+| Black Glasses | Rocket Hideout | Find |
+| Magnet | Multiple | Held by wild Pokemon |
+| Sharp Beak | Multiple | Held by wild Pokemon |
+| Poison Barb | Multiple | Held by wild Arbok |
+| Spell Tag | Pokemon Tower | Held by wild Pokemon |
+| Twisted Spoon | Multiple | Held by wild Pokemon |
+| Dragon Fang | Multiple | Held by wild Pokemon |
+| Metal Powder | Multiple | Held by wild Pokemon |
+| Thick Club | Multiple | Held by wild Pokemon |
+| Stick | Vermilion City | Held by a trade Pokemon |
 | Smoke Ball | --- | --- |
 | Metal Coat | --- | --- |
+| Miracle Seed | --- | --- |
+| Black Belt | --- | --- |
+| Mystic Water | --- | --- |
+| Never Melt Ice | --- | --- |
+| Charcoal | --- | --- |
+| Silk Scarf | --- | --- |
+| Shell Bell | --- | --- |
+| Lucky Punch | --- | --- |
+| Eviolite | --- | --- |
+| Power Anklet | --- | --- |
+| Power Band | --- | --- |
+| Power Belt | --- | --- |
+| Power Bracer | --- | --- |
+| Power Lens | --- | --- |
+| Power Weight | --- | --- |
+| Black Sludge | --- | --- |
+| Big Root | --- | --- |
+| Expert Belt | --- | --- |
+| Life Orb | --- | --- |
+| Wise Glasses | --- | --- |
+| Muscle Band | --- | --- |
+| Power Herb | --- | --- |
+| Red Card | --- | --- |
+| Protective Pads | --- | --- |
+| Rocky Helmet | --- | --- |
+| Razor Fang | --- | --- |
+| Razor Claw | --- | --- |
+| Choice Specs | --- | --- |
+| Choice Scarf | --- | --- |
+| Light Clay | --- | --- |
+| Smooth Rock | --- | --- |
+| Heat Rock | --- | --- |
+| Damp Rock | --- | --- |
+| Icy Rock | --- | --- |
+| Destiny Knot | --- | --- |
+| Pixie Dust | --- | --- |
