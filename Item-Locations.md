@@ -42,7 +42,7 @@
 | 39 | Rock Tomb | Pewter City | Gift |
 | 40 | Aerial Ace | Route 9 | Find |
 | 41 | Torment | Silph Co | Find |
-| 42 | FACADE | xxx | xxx |
+| 42 | Facade | Pokemon Tower | Gift |
 | 43 | Secret Power | Celadon City | Purchase |
 | 44 | Rest | S.S. Anne / Celadon City | Find / Purchase |
 | 45 | Attract | Route 24 | Find |
