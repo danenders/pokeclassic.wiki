@@ -3,12 +3,12 @@
 | ---| --- | --- | --- |
 | 1 | Focus Punch | Silph Co. | Find |
 | 2 | Dragon Claw | Victory Road | Find |
-| 3 | WATER_PULSE | xxx | xxx |
+| 3 | Water Pulze | Cerulean City | Gift |
 | 4 | Calm Mind | Saffron City | Gift |
 | 5 | Roar | Route 4 | Find |
 | 6 | Toxic | Fuchsia City | Gift |
 | 7 | Hail | Victory Road | Find |
-| 8 | BULK_UP | xxx | xxx |
+| 8 | Bulk Up | Silph Co | Find |
 | 9 | Bullet Seed | Mt. Moon | Find |
 | 10 | Hidden Power | xxx | xxx |
 | 11 | Sunny Day | Safari Zone | Find |
@@ -26,12 +26,12 @@
 | 23 | IRON_TAIL | xxx | xxx |
 | 24 | THUNDERBOLT | xxx | xxx |
 | 25 | Thunder | Power Plant | Find |
-| 26 | EARTHQUAKE | xxx | xxx |
+| 26 | Earthquake | Viridian City | Gift |
 | 27 | Return | Route 12 | Gift |
 | 28 | Dig | Cerulean City | Gift |
 | 29 | Psychic| Saffron City | Gift |
 | 30 | SHADOW_BALL | xxx | xxx |
-| 31 | BRICK_BREAK | xxx | xxx |
+| 31 | Brick Break | S.S Anne / Celadon City | Find / Purchase |
 | 32 | Double Team  | Safari Zone | Find |
 | 33 | Reflect | Celadon City | Gift |
 | 34 | Shock Wave | Vermilion City | Gift |
@@ -40,15 +40,15 @@
 | 37 | Sandstorm | Victory Road | Find |
 | 38 | Fire Blast | Cinnabar Island | Gift |
 | 39 | Rock Tomb | Pewter City | Gift |
-| 40 | AERIAL_ACE | xxx | xxx |
-| 41 | TORMENT | xxx | xxx |
+| 40 | Aerial Ace | Route 9 | Find |
+| 41 | Torment | Silph Co | Find |
 | 42 | FACADE | xxx | xxx |
 | 43 | Secret Power | Celadon City | Purchase |
-| 44 | Rest | S.S. Anne | Find |
-| 45 | ATTRACT | xxx | xxx |
+| 44 | Rest | S.S. Anne / Celadon City | Find / Purchase |
+| 45 | Attract | Route 24 | Find |
 | 46 | Thief | Mt. Moon | Find |
-| 47 | STEEL_WING| xxx | xxx |
-| 48 | SKILL_SWAP | xxx | xxx |
+| 47 | Steel Wing | Safari Zone | Find |
+| 48 | Skill Swap | Route 12 | Find |
 | 49 | Snatch  | Rocket Hideout | Find |
 | 50 | Overheat | Victory Road | Find |
 | HM01 | Cut | S.S. Anne | Cut |
