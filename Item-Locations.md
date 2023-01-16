@@ -10,7 +10,7 @@
 | 7 | Hail | Victory Road | Find |
 | 8 | Bulk Up | Silph Co | Find |
 | 9 | Bullet Seed | Mt. Moon | Find |
-| 10 | Hidden Power | xxx | xxx |
+| 10 | Hidden Power | Route 23 | Find |
 | 11 | Sunny Day | Safari Zone | Find |
 | 12 | Taunt | Rocket Hideout | Find |
 | 13 | Ice Beam | Rocket Hideout | Purchase |
