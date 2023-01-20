@@ -2,3 +2,10 @@ What awaits trainers after entering the Hall of Fame? Why, the Battle Tower! New
 
 At the Battle Tower, trainers can compete in Single and Double battles across Level 50 and Open Level modes. Earn BP by completing win streaks to spend at the Tower's shops to improve your Pokemon team's even further!
 
+### Battle Tower Floors
+| # | Location | Features| 
+| ---| --- | --- | 
+| 1 | Battle Tower Lobby | Challenge the Battle Tower |
+| 2 | Battle Tower Shops | 2 Hold Item Vendors, 2 Mint Vendors  |
+| 3 | Battle Tower Lounge | Power Item Vendor, Candy Vendor, Vitamin Vendor, Ability Item Vendor |
+| 0 | Battle Tower Basement | Challenge the Battle Factory |
