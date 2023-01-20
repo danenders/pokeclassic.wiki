@@ -66,19 +66,19 @@
 
 | Item | Location | Method |
 | --- | --- | --- |
-| Bright Powder | Battle Frontier | BP Exchange |
-| White Herb | Battle Frontier | BP Exchange |
+| Bright Powder | Battle Tower | BP Exchange |
+| White Herb | Battle Tower | BP Exchange |
 | Macho Brace | Viridian Gym | Find |
 | EXP Share | Route 15 | Gift |
-| Quick Claw | Battle Frontier | BP Exchange |
+| Quick Claw | Battle Tower | BP Exchange |
 | Soothe Bell | Pokemon Tower | Find |
-| Mental Herb | Battle Frontier | BP Exchange |
+| Mental Herb | Battle Tower | BP Exchange |
 | Silver Powder | Multiple | Held by wild Pokemon |
-| Leftovers | Battle Frontier | BP Exchange |
-| Choice Band | Battle Frontier | BP Exchange |
-| King's Rock | Battle Frontier | BP Exchange |
-| Focus Band | Battle Frontier | BP Exchange |
-| Scope Lens | Battle Frontier | BP Exchange |
+| Leftovers | Battle Tower | BP Exchange |
+| Choice Band | Battle Tower | BP Exchange |
+| King's Rock | Battle Tower | BP Exchange |
+| Focus Band | Battle Tower | BP Exchange |
+| Scope Lens | Battle Tower | BP Exchange |
 | Amulet Coin | Route 16 | Gift |
 | Cleanse Tag | Pokemon Tower | Find |
 | Everstone | Route 10 | Gift |
@@ -101,36 +101,36 @@
 | Miracle Seed | --- | --- |
 | Black Belt | --- | --- |
 | Mystic Water | --- | --- |
-| Never Melt Ice | --- | --- |
-| Charcoal | --- | --- |
+| Never Melt Ice* | Seafoam Islands | --- |
+| Charcoal* | Pokemon Mansion | --- |
 | Silk Scarf | --- | --- |
 | Shell Bell | --- | --- |
 | Lucky Punch | --- | --- |
 | Eviolite | --- | --- |
-| Power Anklet | --- | --- |
-| Power Band | --- | --- |
-| Power Belt | --- | --- |
-| Power Bracer | --- | --- |
-| Power Lens | --- | --- |
-| Power Weight | --- | --- |
+| Power Anklet | Battle Tower | BP Exchange |
+| Power Band | Battle Tower | BP Exchange |
+| Power Belt | Battle Tower | BP Exchange |
+| Power Bracer | Battle Tower | BP Exchange |
+| Power Lens |Battle Tower | BP Exchange |
+| Power Weight | Battle Tower | BP Exchange |
 | Black Sludge | --- | --- |
 | Big Root | --- | --- |
 | Expert Belt | --- | --- |
-| Life Orb | --- | --- |
-| Wise Glasses | --- | --- |
-| Muscle Band | --- | --- |
-| Power Herb | --- | --- |
-| Red Card | --- | --- |
-| Protective Pads | --- | --- |
-| Rocky Helmet | --- | --- |
-| Razor Fang | --- | --- |
-| Razor Claw | --- | --- |
-| Choice Specs | --- | --- |
-| Choice Scarf | --- | --- |
+| Life Orb | Battle Tower | BP Exchange |
+| Wise Glasses | Battle Tower | BP Exchange |
+| Muscle Band | Battle Tower | BP Exchange |
+| Power Herb | Battle Tower | BP Exchange |
+| Red Card | Battle Tower | BP Exchange |
+| Protective Pads* | Cycling Road | Gift |
+| Rocky Helmet* | Rock Tunnel | Gift |
+| Razor Fang | Battle Tower | BP Exchange |
+| Razor Claw | Battle Tower | BP Exchange |
+| Choice Specs | Battle Tower | BP Exchange |
+| Choice Scarf | Battle Tower | BP Exchange |
 | Light Clay | --- | --- |
-| Smooth Rock | --- | --- |
-| Heat Rock | --- | --- |
-| Damp Rock | --- | --- |
-| Icy Rock | --- | --- |
+| Smooth Rock* | Diglett's Cave | Find |
+| Heat Rock* | Victory Road | Find |
+| Damp Rock* | Safari Zone | Find |
+| Icy Rock* | Seafoam Islands | Find |
 | Destiny Knot | --- | --- |
-| Pixie Dust | --- | --- |
+| Pixie Dust* | Mt. Moon | --- |
