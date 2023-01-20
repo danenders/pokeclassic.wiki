@@ -7,4 +7,5 @@ _Information related to playing PokéClassic_
 * [Item Locations](https://github.com/danenders/pokeclassic/wiki/Item-Locations)
 * Partner Pokémon
 * [Daily Events](https://github.com/danenders/pokeclassic/wiki/Daily-Events)
+* The Battle Tower
 * New Content
