@@ -101,8 +101,8 @@
 | Miracle Seed | --- | --- |
 | Black Belt | --- | --- |
 | Mystic Water | --- | --- |
-| Never Melt Ice* | Seafoam Islands | --- |
-| Charcoal* | Pokemon Mansion | --- |
+| Never Melt Ice | Seafoam Islands | Find |
+| Charcoal | Pokemon Mansion | --- |
 | Silk Scarf | --- | --- |
 | Shell Bell | --- | --- |
 | Lucky Punch | --- | --- |
@@ -122,15 +122,15 @@
 | Power Herb | Battle Tower | BP Exchange |
 | Red Card | Battle Tower | BP Exchange |
 | Protective Pads* | Cycling Road | Gift |
-| Rocky Helmet* | Rock Tunnel | Gift |
+| Rocky Helmet | Rock Tunnel | Gift |
 | Razor Fang | Battle Tower | BP Exchange |
 | Razor Claw | Battle Tower | BP Exchange |
 | Choice Specs | Battle Tower | BP Exchange |
 | Choice Scarf | Battle Tower | BP Exchange |
 | Light Clay | --- | --- |
-| Smooth Rock* | Diglett's Cave | Find |
-| Heat Rock* | Victory Road | Find |
-| Damp Rock* | Safari Zone | Find |
-| Icy Rock* | Seafoam Islands | Find |
+| Smooth Rock | Diglett's Cave | Find |
+| Heat Rock | Victory Road | Find |
+| Damp Rock | Safari Zone | Find |
+| Icy Rock | Seafoam Islands | Find |
 | Destiny Knot | --- | --- |
 | Pixie Dust* | Mt. Moon | --- |
