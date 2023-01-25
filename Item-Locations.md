@@ -114,7 +114,7 @@
 | Power Lens |Battle Tower | BP Exchange |
 | Power Weight | Battle Tower | BP Exchange |
 | Black Sludge | --- | --- |
-| Big Root | --- | --- |
+| Big Root | Route 14 | Find |
 | Expert Belt | --- | --- |
 | Life Orb | Battle Tower | BP Exchange |
 | Wise Glasses | Battle Tower | BP Exchange |
