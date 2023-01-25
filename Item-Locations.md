@@ -121,7 +121,7 @@
 | Muscle Band | Battle Tower | BP Exchange |
 | Power Herb | Battle Tower | BP Exchange |
 | Red Card | Battle Tower | BP Exchange |
-| Protective Pads* | Cycling Road | Gift |
+| Protective Pads | Route 18 | Gift |
 | Rocky Helmet | Rock Tunnel | Gift |
 | Razor Fang | Battle Tower | BP Exchange |
 | Razor Claw | Battle Tower | BP Exchange |
