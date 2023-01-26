@@ -102,9 +102,9 @@
 | Black Belt | --- | --- |
 | Mystic Water | --- | --- |
 | Never Melt Ice | Seafoam Islands | Find |
-| Charcoal | Pokemon Mansion | --- |
+| Charcoal | Pokemon Mansion | Find |
 | Silk Scarf | --- | --- |
-| Shell Bell | --- | --- |
+| Shell Bell | Cinnabar Island | Find |
 | Lucky Punch | --- | --- |
 | Eviolite | --- | --- |
 | Power Anklet | Battle Tower | BP Exchange |
@@ -113,7 +113,7 @@
 | Power Bracer | Battle Tower | BP Exchange |
 | Power Lens |Battle Tower | BP Exchange |
 | Power Weight | Battle Tower | BP Exchange |
-| Black Sludge | --- | --- |
+| Black Sludge | Pokemon Mansion | Find |
 | Big Root | Route 14 | Find |
 | Expert Belt | --- | --- |
 | Life Orb | Battle Tower | BP Exchange |
@@ -127,7 +127,7 @@
 | Razor Claw | Battle Tower | BP Exchange |
 | Choice Specs | Battle Tower | BP Exchange |
 | Choice Scarf | Battle Tower | BP Exchange |
-| Light Clay | --- | --- |
+| Light Clay | Cinnabar Island | Find |
 | Smooth Rock | Diglett's Cave | Find |
 | Heat Rock | Victory Road | Find |
 | Damp Rock | Safari Zone | Find |
