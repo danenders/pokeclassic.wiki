@@ -115,7 +115,7 @@
 | Power Weight | Battle Tower | BP Exchange |
 | Black Sludge | Pokemon Mansion | Find |
 | Big Root | Route 14 | Find |
-| Expert Belt | --- | --- |
+| Expert Belt | Saffron City Dojo | Gift |
 | Life Orb | Battle Tower | BP Exchange |
 | Wise Glasses | Battle Tower | BP Exchange |
 | Muscle Band | Battle Tower | BP Exchange |
