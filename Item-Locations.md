@@ -103,7 +103,7 @@
 | Mystic Water | Cerulean Gym | Find |
 | Never Melt Ice | Seafoam Islands | Find |
 | Charcoal | Pokemon Mansion | Find |
-| Silk Scarf | --- | --- |
+| Silk Scarf | Lavender Town | Gift |
 | Shell Bell | Cinnabar Island | Find |
 | Lucky Punch | --- | --- |
 | Eviolite | --- | --- |
