@@ -99,7 +99,7 @@
 | Smoke Ball | Fuchsia Gym | Find |
 | Metal Coat | --- | --- |
 | Miracle Seed | --- | --- |
-| Black Belt | --- | --- |
+| Black Belt | Saffron City | Gift |
 | Mystic Water | Cerulean Gym | Find |
 | Never Melt Ice | Seafoam Islands | Find |
 | Charcoal | Pokemon Mansion | Find |
