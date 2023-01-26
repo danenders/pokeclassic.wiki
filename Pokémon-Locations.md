@@ -9,9 +9,11 @@
 
 **Limited Pokemon**: 8
 > These Pokemon can be only be obtained via in game events or encounters. However, these methods may be repeatable in some cases.
+> Limited Pokemon: Hitmonlee, Hitmonchan, 
 
 **Legendary Pokemon**: 5
 > These Pokemon can be only be obtained once, via special in game encounters. They are truly unique!
+> Legendary: Articuno, Zapdos, Moltres, Mewtwo, Mew
 
 **Partner Pokemon**: 1 (not included in Dex total)
 > You have a special bond with your starter, and it is not quite like the others of its kind.
