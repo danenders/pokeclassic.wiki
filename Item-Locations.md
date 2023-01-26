@@ -106,7 +106,7 @@
 | Silk Scarf | Lavender Town | Gift |
 | Shell Bell | Cinnabar Island | Find |
 | Lucky Punch | --- | --- |
-| Eviolite | --- | --- |
+| Eviolite | Cerulean City | Gift |
 | Power Anklet | Battle Tower | BP Exchange |
 | Power Band | Battle Tower | BP Exchange |
 | Power Belt | Battle Tower | BP Exchange |
