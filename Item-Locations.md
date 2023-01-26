@@ -96,7 +96,7 @@
 | Metal Powder | Multiple | Held by wild Pokemon |
 | Thick Club | Multiple | Held by wild Pokemon |
 | Stick | Multiple | Held by wild Pokemon |
-| Smoke Ball | --- | --- |
+| Smoke Ball | Fuchsia Gym | Find |
 | Metal Coat | --- | --- |
 | Miracle Seed | --- | --- |
 | Black Belt | --- | --- |
