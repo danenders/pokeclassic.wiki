@@ -133,4 +133,4 @@
 | Damp Rock | Safari Zone | Find |
 | Icy Rock | Seafoam Islands | Find |
 | Destiny Knot | --- | --- |
-| Pixie Dust* | Mt. Moon | --- |
+| Pixie Dust | Route 4 | Find |
