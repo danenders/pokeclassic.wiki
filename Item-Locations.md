@@ -97,15 +97,15 @@
 | Thick Club | Multiple | Held by wild Pokemon |
 | Stick | Multiple | Held by wild Pokemon |
 | Smoke Ball | Fuchsia Gym | Find |
-| Metal Coat | --- | --- |
-| Miracle Seed | --- | --- |
+| Metal Coat | Power Plant | Find |
+| Miracle Seed | Viridian Forest | Find |
 | Black Belt | Saffron City | Gift |
 | Mystic Water | Cerulean Gym | Find |
 | Never Melt Ice | Seafoam Islands | Find |
 | Charcoal | Pokemon Mansion | Find |
 | Silk Scarf | Lavender Town | Gift |
 | Shell Bell | Cinnabar Island | Find |
-| Lucky Punch | --- | --- |
+| Lucky Punch | Safari Zone | Held by Wild Pokemon |
 | Eviolite | Cerulean City | Gift |
 | Power Anklet | Battle Tower | BP Exchange |
 | Power Band | Battle Tower | BP Exchange |
@@ -132,5 +132,5 @@
 | Heat Rock | Victory Road | Find |
 | Damp Rock | Safari Zone | Find |
 | Icy Rock | Seafoam Islands | Find |
-| Destiny Knot | --- | --- |
+| Destiny Knot | Vermilion City | Gift |
 | Pixie Dust | Route 4 | Find |
