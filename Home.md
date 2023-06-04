@@ -3,7 +3,7 @@
 ## PokéClassic Guides
 _Information related to playing PokéClassic_  
 * Changes from Gen 3
-* [Pokémon Locations](https://github.com/danenders/pokeclassic/wiki/Pokemon-Locations)
+* [Pokémon Locations](https://github.com/danenders/pokeclassic/wiki/Pok%C3%A9mon-Locations)
 * [Item Locations](https://github.com/danenders/pokeclassic/wiki/Item-Locations)
 * Partner Pokémon
 * [Daily Events](https://github.com/danenders/pokeclassic/wiki/Daily-Events)
